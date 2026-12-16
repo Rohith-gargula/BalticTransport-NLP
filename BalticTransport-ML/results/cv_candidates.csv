@@ -1,0 +1,17 @@
+model,params,cv_mae_min,cv_mae_sd
+Median baseline,{},32.44918918918919,1.5075004528756075
+Linear regression,{},7.936647421770441,0.8890411379385336
+Decision tree,"{""model__max_depth"": 4, ""model__min_samples_leaf"": 5}",9.993097382557096,0.7486210525335704
+Decision tree,"{""model__max_depth"": 4, ""model__min_samples_leaf"": 15}",9.983276745119614,0.7443572802949101
+Decision tree,"{""model__max_depth"": 8, ""model__min_samples_leaf"": 5}",8.774734252975268,0.33260227387874214
+Decision tree,"{""model__max_depth"": 8, ""model__min_samples_leaf"": 15}",8.553856640030816,0.539704368910025
+Decision tree,"{""model__max_depth"": 12, ""model__min_samples_leaf"": 5}",9.093342989278383,0.27704583006986033
+Decision tree,"{""model__max_depth"": 12, ""model__min_samples_leaf"": 15}",8.715575040096743,0.5328100465198451
+Decision tree,"{""model__max_depth"": null, ""model__min_samples_leaf"": 5}",9.231925006121177,0.2046524802219691
+Decision tree,"{""model__max_depth"": null, ""model__min_samples_leaf"": 15}",8.734660843971316,0.5436747221466424
+Random forest,"{""model__max_depth"": 8, ""model__min_samples_leaf"": 2}",7.994789514772968,0.6898244020439037
+Random forest,"{""model__max_depth"": 8, ""model__min_samples_leaf"": 8}",8.025914464362938,0.7114237962162384
+Random forest,"{""model__max_depth"": 16, ""model__min_samples_leaf"": 2}",8.013518299863472,0.6960730121945197
+Random forest,"{""model__max_depth"": 16, ""model__min_samples_leaf"": 8}",8.042458762586048,0.6976446221473693
+Random forest,"{""model__max_depth"": null, ""model__min_samples_leaf"": 2}",8.023456673980343,0.6834472225084229
+Random forest,"{""model__max_depth"": null, ""model__min_samples_leaf"": 8}",8.042848900311007,0.6953699037311666

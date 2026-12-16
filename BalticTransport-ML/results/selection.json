@@ -1,0 +1,4 @@
+{
+  "selected_by_training_cv": "Linear regression",
+  "criterion": "lowest grouped training CV MAE"
+}

@@ -497,3 +497,33 @@ See:
 
 
 This project demonstrates practical work with Python, data analysis, GTFS data processing, data visualization, data quality validation, NLP pipeline design, and interactive dashboard development.
+---
+## BalticTransport-ML
+### Predictive Modelling of Scheduled Public Transport Journey Duration in Latvia Using Machine Learning
+This extension applies supervised machine learning
+to Latvia's official archived GTFS timetable data.
+### Machine Learning Algorithms
+- Linear Regression
+- Decision Tree Regression
+- Random Forest Regression
+- Median Baseline
+### Dataset
+- Routes: 1,013
+- Stops: 10,167
+- Scheduled trips: 6,344
+- Stop-time records: 106,803
+### Experimental Results
+| Model | MAE (min) | RMSE (min) | R2 |
+|---|---:|---:|---:|
+| Median Baseline | 33.10 | 53.57 | -0.1292 |
+| Linear Regression | 7.49 | 11.48 | 0.9482 |
+| Decision Tree | 9.07 | 12.93 | 0.9343 |
+| Random Forest | 8.36 | 11.99 | 0.9435 |
+Linear Regression achieved the lowest cross-validation
+and held-out prediction errors.
+The model estimates scheduled journey duration,
+not actual journey delays.
+All four automated tests passed successfully.
+[View ML Implementation](./BalticTransport-ML)
+[View Experimental Results](./BalticTransport-ML/results)
+[View Generated Graphs](./BalticTransport-ML/results/figures)

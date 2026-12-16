@@ -1,0 +1,9 @@
+test_distance (test_experiment.TestExperiment.test_distance) ... ok
+test_feature_allowlist (test_experiment.TestExperiment.test_feature_allowlist) ... ok
+test_saved_split (test_experiment.TestExperiment.test_saved_split) ... ok
+test_service_day (test_experiment.TestExperiment.test_service_day) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.036s
+
+OK
