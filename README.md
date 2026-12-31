@@ -1,4 +1,7 @@
 ﻿# BalticTransport-NLP
+
+![Transport project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/Transport-cover.svg)
+
 ## 🎥 Project Demo
 
 [▶ Watch the BalticTransport-NLP Demo Video](./BalticTransport-Demo.mp4)
@@ -49,7 +52,12 @@ The following visualizations summarize key findings from the Latvia GTFS timetab
 <details>
 <summary>View Top Routes</summary>
 
+<details>
+<summary>Top Routes</summary>
+
 ![Top Routes](docs/images/01_top_routes.png)
+
+</details>
 
 </details>
 
@@ -58,7 +66,12 @@ The following visualizations summarize key findings from the Latvia GTFS timetab
 <details>
 <summary>View Hourly Scheduled Service</summary>
 
+<details>
+<summary>Hourly Scheduled Service</summary>
+
 ![Hourly Scheduled Service](docs/images/03_hourly_service.png)
+
+</details>
 
 </details>
 
@@ -67,7 +80,12 @@ The following visualizations summarize key findings from the Latvia GTFS timetab
 <details>
 <summary>View Geographic Distribution of Stops</summary>
 
+<details>
+<summary>Geographic Distribution of Stops</summary>
+
 ![Geographic Distribution of Stops](docs/images/07_latvia_stop_distribution.png)
+
+</details>
 
 </details>
 
@@ -76,7 +94,12 @@ The following visualizations summarize key findings from the Latvia GTFS timetab
 <details>
 <summary>View GTFS Data Quality</summary>
 
+<details>
+<summary>GTFS Data Quality</summary>
+
 ![GTFS Data Quality](docs/images/10_data_quality.png)
+
+</details>
 
 </details>
 
