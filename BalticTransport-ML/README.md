@@ -1,5 +1,8 @@
 # BalticTransport-ML
 
+![Journey project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/Journey-cover.svg)
+
+
 Predictive modelling of scheduled public transport journey duration in Latvia using traditional supervised regression.
 
 **Research question:** How accurately can the planned end-to-end running time of a previously unseen route be estimated from its planned stop sequence, approximate geometry, service type and departure hour?
