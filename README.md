@@ -46,19 +46,39 @@ The following visualizations summarize key findings from the Latvia GTFS timetab
 
 #### 1. Top Routes
 
+<details>
+<summary>View Top Routes</summary>
+
 ![Top Routes](docs/images/01_top_routes.png)
+
+</details>
 
 #### 2. Hourly Scheduled Service
 
+<details>
+<summary>View Hourly Scheduled Service</summary>
+
 ![Hourly Scheduled Service](docs/images/03_hourly_service.png)
+
+</details>
 
 #### 3. Geographic Distribution of Stops Across Latvia
 
+<details>
+<summary>View Geographic Distribution of Stops</summary>
+
 ![Geographic Distribution of Stops](docs/images/07_latvia_stop_distribution.png)
+
+</details>
 
 #### 4. GTFS Data Quality Validation
 
+<details>
+<summary>View GTFS Data Quality</summary>
+
 ![GTFS Data Quality](docs/images/10_data_quality.png)
+
+</details>
 
 The GTFS analysis uses public transport timetable data published by Autotransporta direkcija (ATD).
 
